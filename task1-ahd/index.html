@@ -1,331 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Customer Testimonials - HTML</title>
-    <!-- Google Fonts: Inter -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Link to the external stylesheet -->
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Testimonials — Islam Masmar</title>
+
+  <!-- Web font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="container">
+    <h1>What people say about Islam Masmar</h1>
+    <div class="grid">
+      <div>
+        <div class="card bubble">
+          I followed the project ideas and tasks provided by Islam Masmar. In a few months my portfolio improved and I felt confident applying for jobs.
+          <br><br>
+          <strong>Highly recommended — clear, practical and encouraging.</strong>
+        </div>
+        <div class="bubble-meta">
+          <img class="avatar" src="https://randomuser.me/api/portraits/men/75.jpg" alt="reviewer avatar">
+          <div>
+            <div class="name">Omar Nasir</div>
+            <div class="role">Junior Frontend Developer</div>
+          </div>
+        </div>
+      </div>
 
-    <div class="container space-y-12">
-        <!-- Main Header -->
-        <div class="text-center space-y-4">
-            <h1 class="text-5xl font-bold bg-gradient-to-r from-primary to-accent text-transparent">
-                Our Customer Testimonials
-            </h1>
-            <p class="text-xl" style="color: var(--muted-foreground);">What our community says about us</p>
+      <div>
+        <div class="card outline">
+          After joining Islam Masmar's learning path in 2021, I landed my first frontend role. The guidance and project-based approach made the difference.
+          <div class="meta" style="margin-top:18px;">
+            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="mini avatar">
+            <div>
+              <div style="font-weight:700">Maya Al-Hassan</div>
+              <div style="color:var(--muted); font-size:13px">Software Engineer</div>
+            </div>
+          </div>
         </div>
 
-        <!-- Testimonial Cards Grid 1 -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="card card-dark lg:col-span-1">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Artem Jones" class="avatar">
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-lg">Artem Jones</h3>
-                            <p class="text-sm">Junior Frontend Developer</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem; color: #cbd5e1;">
-                        I've been solving all the project ideas on roadmap.sh and I'm amazed by how far I have come from scratch. I highly recommend it!
-                    </p>
-                </div>
+        <div class="mini-list">
+          <div class="mini-item">
+            <img src="https://randomuser.me/api/portraits/women/44.jpg" width="52" height="52" alt="">
+            <div>
+              <div style="font-weight:600">Safa Alami</div>
+              <div style="color:var(--muted); font-size:13px">UX Researcher</div>
             </div>
+          </div>
 
-            <div class="card card-light lg:col-span-1">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face" alt="Maria Rodriguez" class="avatar">
-                        <div class="flex-1">
-                            <div class="star-rating">
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                            </div>
-                            <h3 class="font-semibold text-lg">Maria Rodriguez</h3>
-                            <p class="text-sm">Full Stack Developer</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem;">
-                        Since the beginning of my career in 2021, I have only followed one source, roadmap.sh, and it has really helped me go from nothing to getting a job and changing my family's financial path.
-                    </p>
-                </div>
+          <div class="mini-item">
+            <img src="https://randomuser.me/api/portraits/men/21.jpg" width="52" height="52" alt="">
+            <div>
+              <div style="font-weight:600">Khaled Yousef</div>
+              <div style="color:var(--muted); font-size:13px">DevOps</div>
             </div>
-
-            <div class="card card-featured lg:col-span-1">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face" alt="Jackie Mclane" class="avatar">
-                        <div class="flex-1">
-                            <div class="star-rating">
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                            </div>
-                            <h3 class="font-semibold text-lg">Jackie Mclane</h3>
-                            <p class="text-sm">Engineering Manager</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem; color: #e5e7eb;">
-                        I find myself recommending roadmap.sh to all interns or junior developers. It's a great way to build skills and grow in your career path.
-                    </p>
-                </div>
-            </div>
+          </div>
         </div>
+      </div>
 
-        <!-- Featured Testimonial with Carousel -->
-        <div class="featured-card">
-            <div class="space-y-8">
-                <div class="text-center">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="quote-icon"><path d="M3 21h3a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H3v16zM15 21h3a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H15v16z"></path></svg>
-                </div>
-
-                <blockquote class="testimonial-content">
-                    <span style="color: rgba(var(--primary-rgb), 0.4); font-size: 3rem; position: absolute; top: -1rem; left: -0.5rem;">"</span>
-                    <p class="testimonial-text current-testimonial-text">
-                        roadmap.sh is an incredible resource. I was fortunate to discover it during my college days in 2018. Back then, it was just a single repository with three images. It's amazing to see the massive impact it has had on millions of lives since.
-                    </p>
-                </blockquote>
-
-                <div class="carousel-nav">
-                    <button class="carousel-btn" id="prev-btn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-                    </button>
-
-                    <div class="carousel-avatars">
-                        <div class="carousel-avatar-wrapper">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" alt="Artem Jones" class="carousel-avatar active" data-index="0">
-                        </div>
-                        <div class="carousel-avatar-wrapper">
-                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face" alt="Jackie Mclane" class="carousel-avatar" data-index="1">
-                        </div>
-                        <div class="carousel-avatar-wrapper">
-                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face" alt="Sarah Chen" class="carousel-avatar" data-index="2">
-                        </div>
-                    </div>
-
-                    <button class="carousel-btn" id="next-btn">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
-                    </button>
-                </div>
-
-                <div class="author-info">
-                    <h3 class="author-name" id="author-name">Artem Jones</h3>
-                    <p class="author-role" id="author-role">Frontend Developer</p>
-                </div>
-
-                <div class="progress-dots" id="progress-dots">
-                    <div class="dot active" data-index="0"></div>
-                    <div class="dot" data-index="1"></div>
-                    <div class="dot" data-index="2"></div>
-                </div>
+      <div>
+        <div class="card" style="height:100%; display:flex; flex-direction:column; justify-content:center;">
+          <div style="color:var(--muted); line-height:1.6;">
+            Quick notes from the community — Islam shares practical tips and short exercises that build real skills.
+          </div>
+          <div style="display:flex; gap:12px; align-items:center; margin-top:16px;">
+            <img src="https://randomuser.me/api/portraits/men/16.jpg" width="64" height="64" style="border-radius:50%; object-fit:cover; border:4px solid #fff; box-shadow:0 6px 14px rgba(0,0,0,0.06)" alt="">
+            <div>
+              <div style="font-weight:700">Aram Khouri</div>
+              <div style="font-size:13px; color:var(--muted);">Content Creator</div>
             </div>
+          </div>
         </div>
+      </div>
 
-        <!-- Testimonial Cards Grid 2 -->
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div class="card card-gradient">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face" alt="David Kim" class="avatar">
-                        <div class="flex-1">
-                            <div class="star-rating">
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                            </div>
-                            <h3 class="font-semibold text-lg" style="color: white;">David Kim</h3>
-                            <p class="text-sm" style="color: #cbd5e1;">DevOps Engineer</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem; color: #e2e8f0;">
-                        roadmap.sh gave me the structure I needed to transition into DevOps. The step-by-step guidance was invaluable for changing my career path.
-                    </p>
-                </div>
-            </div>
+      <div class="card portrait" style="padding:0;">
+        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="large portrait">
+      </div>
 
-            <div class="card card-light">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face" alt="Sarah Chen" class="avatar">
-                        <div class="flex-1">
-                            <div class="star-rating">
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                            </div>
-                            <h3 class="font-semibold text-lg">Sarah Chen</h3>
-                            <p class="text-sm">UX/UI Designer</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem;">
-                        The clear learning paths and hands-on projects helped me land my first job as a developer. The community is incredibly supportive, too!
-                    </p>
-                </div>
-            </div>
+      <div class="card dark-test">
+        <div class="stars">★★★★★</div>
+        <h3>Jackie Mackle</h3>
+        <div class="role">Engineering Manager</div>
+        <p>I always recommend Islam Masmar to interns and junior engineers. His project-based feedback helped many candidates get hired.</p>
+      </div>
+
+      <div class="card mini-item" style="align-items:flex-start;">
+        <img src="https://randomuser.me/api/portraits/women/21.jpg" width="54" height="54" style="border-radius:10px;" alt="">
+        <div>
+          <div style="font-weight:600">Lina Harb</div>
+          <div style="color:var(--muted); font-size:13px">Product Designer</div>
         </div>
+      </div>
 
-        <!-- Testimonial Cards Grid 3 -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div class="card card-dark">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face" alt="Ahmed Mohammed" class="avatar">
-                        <div class="flex-1">
-                            <h3 class="font-semibold text-lg">Ahmed Mohammed</h3>
-                            <p class="text-sm">React Developer</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem; color: #cbd5e1;">
-                        roadmap.sh completely changed my career. From working in a coffee shop to a React developer at a major tech company!
-                    </p>
-                </div>
-            </div>
-
-            <div class="card card-featured">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&h=150&fit=crop&crop=face" alt="Fatima Alali" class="avatar">
-                        <div class="flex-1">
-                            <div class="star-rating">
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                            </div>
-                            <h3 class="font-semibold text-lg">Fatima Alali</h3>
-                            <p class="text-sm">Backend Developer</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem; color: #e5e7eb;">
-                        The logical sequencing of skills on roadmap.sh made learning to code enjoyable, not overwhelming.
-                    </p>
-                </div>
-            </div>
-
-            <div class="card card-gradient">
-                <div class="card-content">
-                    <div class="flex items-start gap-4">
-                        <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=150&h=150&fit=crop&crop=face" alt="Michael Johnson" class="avatar">
-                        <div class="flex-1">
-                            <div class="star-rating">
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                                <svg class="star" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
-                            </div>
-                            <h3 class="font-semibold text-lg" style="color: white;">Michael Johnson</h3>
-                            <p class="text-sm" style="color: #cbd5e1;">Mobile Developer</p>
-                        </div>
-                    </div>
-                    <p class="testimonial-text" style="margin-top: 1rem; color: #e2e8f0;">
-                        The best learning resource I have found online. The content is up-to-date and the community is amazing.
-                    </p>
-                </div>
-            </div>
+      <div class="card bottom">
+        <p><strong>Islam Masmar</strong> changed how I build projects — simple exercises turned into strong portfolio pieces that helped me get interviews.</p>
+        <div class="carousel">
+          <button aria-label="previous" style="background:none;border:1px solid #e7eaf0;border-radius:50%;width:40px;height:40px;cursor:pointer;">‹</button>
+          <div class="avatars">
+            <img class="small-avatar" src="https://randomuser.me/api/portraits/men/32.jpg" alt="">
+            <img class="active-avatar" src="https://randomuser.me/api/portraits/men/75.jpg" alt="">
+            <img class="small-avatar" src="https://randomuser.me/api/portraits/men/16.jpg" alt="">
+          </div>
+          <button aria-label="next" style="background:none;border:1px solid #e7eaf0;border-radius:50%;width:40px;height:40px;cursor:pointer;">›</button>
         </div>
+        <div style="margin-top:14px; font-weight:600;">Islam Masmar</div>
+      </div>
     </div>
-
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            // Testimonial data for the carousel
-            const testimonialsData = [
-                {
-                    id: 1,
-                    name: "Artem Jones",
-                    content: "roadmap.sh is an incredible resource. I was fortunate to discover it during my college days in 2018. Back then, it was just a single repository with three images. It's amazing to see the massive impact it has had on millions of lives since.",
-                    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
-                    role: "Frontend Developer"
-                },
-                {
-                    id: 2,
-                    name: "Jackie Mclane",
-                    content: "I find myself recommending roadmap.sh to all interns or junior developers. It's a great way to build skills and grow in your career path.",
-                    avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
-                    role: "Engineering Manager"
-                },
-                {
-                    id: 3,
-                    name: "Sarah Chen",
-                    content: "The organized learning paths on roadmap.sh helped me transition from design to development. I couldn't have done it without this amazing resource!",
-                    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
-                    role: "UX/UI Designer"
-                }
-            ];
-
-            const testimonialText = document.querySelector('.current-testimonial-text');
-            const authorName = document.getElementById('author-name');
-            const authorRole = document.getElementById('author-role');
-            const carouselAvatars = document.querySelectorAll('.carousel-avatar');
-            const progressDots = document.querySelectorAll('.dot');
-            const prevBtn = document.getElementById('prev-btn');
-            const nextBtn = document.getElementById('next-btn');
-
-            let currentIndex = 0;
-
-            // Function to update the carousel content
-            const updateCarousel = (index) => {
-                const currentTestimonial = testimonialsData[index];
-
-                testimonialText.textContent = currentTestimonial.content;
-                authorName.textContent = currentTestimonial.name;
-                authorRole.textContent = currentTestimonial.role;
-
-                carouselAvatars.forEach(avatar => avatar.classList.remove('active'));
-                carouselAvatars[index].classList.add('active');
-
-                progressDots.forEach(dot => dot.classList.remove('active'));
-                progressDots[index].classList.add('active');
-            };
-
-            // Event listeners for navigation buttons
-            prevBtn.addEventListener('click', () => {
-                currentIndex = (currentIndex - 1 + testimonialsData.length) % testimonialsData.length;
-                updateCarousel(currentIndex);
-            });
-
-            nextBtn.addEventListener('click', () => {
-                currentIndex = (currentIndex + 1) % testimonialsData.length;
-                updateCarousel(currentIndex);
-            });
-
-            // Event listeners for avatar clicks
-            carouselAvatars.forEach((avatar, index) => {
-                avatar.addEventListener('click', () => {
-                    currentIndex = index;
-                    updateCarousel(currentIndex);
-                });
-            });
-
-            // Event listeners for progress dot clicks
-            progressDots.forEach((dot, index) => {
-                dot.addEventListener('click', () => {
-                    currentIndex = index;
-                    updateCarousel(currentIndex);
-                });
-            });
-
-            // Initial update of the carousel
-            updateCarousel(currentIndex);
-        });
-    </script>
-
+  </div>
 </body>
 </html>
